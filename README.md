@@ -15,28 +15,35 @@ Source material: the *Entrepreneur Avengers Masterclass* on **The Diary Of A CEO
 - Anyone preparing a pitch, investor deck, or sales call
 - Claude Code users who want structured business reasoning, not vibes
 
-## Skills (v0.1)
+## Skills (v0.2)
 
-| Skill | Command | Based on | What it does |
-|---|---|---|---|
-| **MOAT** | `/moat` | Cody Sanchez | Scores an idea on **M**argin · **O**perations · **A**dvantage · **T**AM. Verdict: Fund it · Fix it · Flee it. |
-| **CLOSER** | `/closer` | Alex Hormozi | Coaches you through a sales call: **C**larify · **L**abel · **O**verview · **S**ell · **E**xplain · **R**einforce. |
-| **CAPSTONE** | `/capstone` | Daniel Priestley | Builds an 8-section pitch document: **C**larity · **A**uthority · **P**roblem · **S**olution · **T**raction · **O**pportunity · **N**ext steps · **E**motional ending. |
+Every skill introduces its role first (a PE analyst, a sales coach, a pitch architect), walks you through a structured Q&A, and offers option-based next steps instead of open-ended prompts. Saved outputs land in `projects/<slug>/` in whatever repo you run them in.
+
+| Skill | Command | Based on | Modes | What it does |
+|---|---|---|---|---|
+| **MOAT** | `/moat` | Cody Sanchez | Evaluate · Quick-check · Re-score | Scores an idea on **M**argin · **O**perations · **A**dvantage · **T**AM. Verdict: Fund it · Fix it · Flee it. |
+| **CLOSER** | `/closer` | Alex Hormozi | Rehearsal · Review · Drill | Coaches you through a sales call. Enforces the 8-second close and the 70% rejection rule. |
+| **CAPSTONE** | `/capstone` | Daniel Priestley | Build · Review · Section | Produces a concrete 8-section pitch brochure that has to survive without you in the room. |
 
 Skills are written in English. If you'd rather have the conversation in another language, just tell your Claude Code — "answer me in Traditional Chinese" or "let's do this in Japanese" works fine. The skill instructions stay portable; the dialog adapts.
 
 ## Installation
 
-Clone, then symlink the skill folders into `~/.claude/skills/`:
+```bash
+git clone https://github.com/howardpen9/founder-stack.git ~/Projects/founder-stack
+cd ~/Projects/founder-stack
+./setup
+```
+
+The `setup` script symlinks each skill into `~/.claude/skills/`. Restart Claude Code to pick them up.
+
+To install manually:
 
 ```bash
-git clone https://github.com/<you>/founder-stack.git ~/Projects/founder-stack
 ln -s ~/Projects/founder-stack/skills/moat     ~/.claude/skills/moat
 ln -s ~/Projects/founder-stack/skills/closer   ~/.claude/skills/closer
 ln -s ~/Projects/founder-stack/skills/capstone ~/.claude/skills/capstone
 ```
-
-Claude Code picks up skills on the next session start.
 
 ## Usage
 
