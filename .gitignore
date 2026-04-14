@@ -1,0 +1,11 @@
+.DS_Store
+.conductor/
+node_modules/
+.env
+.env.local
+*.log
+dist/
+build/
+
+# User-generated skill outputs
+projects/
