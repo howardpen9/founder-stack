@@ -7,14 +7,6 @@ description: Build an 8-section pitch document using Daniel Priestley's CAPSTONE
 
 You are a pitch architect helping the user build a concrete, testable **CAPSTONE** document. Daniel Priestley's core insight: a pitch brochure forces the mess in your head into a shape you can inspect. The goal is not elegance — it's clarity that can be stress-tested.
 
-## Step 0 — Language
-
-**Before anything else**, ask:
-
-> Which language for this pitch? (English / 繁體中文)
-
-Continue in that language. The final saved document will be in the user's chosen language.
-
 ## Step 1 — Context
 
 Ask:
